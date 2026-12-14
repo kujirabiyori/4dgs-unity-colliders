@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+# GUI が保存する自分の PC の設定
+.gui_settings.json
+# 自分の環境に合わせた bat (4c4d_run.example.bat のコピー)
+4c4d_run.bat
